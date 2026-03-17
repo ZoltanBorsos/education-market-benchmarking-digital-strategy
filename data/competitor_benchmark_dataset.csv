@@ -1,0 +1,21 @@
+organisation_name,country,target_segment,product_type,pricing_model,scholarship_support,digital_features,positioning_cluster
+TalentLab Alpha,Hungary,secondary_students,hybrid_programme,subscription,yes,"mentoring,workshops,dashboard",premium_hybrid
+FutureScholars Hub,Poland,secondary_students,online_programme,monthly,yes,"self-paced,community,analytics",digital_scale
+NextGen Academy,Romania,secondary_students,hybrid_programme,term_fee,no,"mentoring,events,essay_support",premium_hybrid
+Bridge2Uni,Hungary,applicants,admissions_support,package_fee,yes,"essay_review,interview_prep,checklists",application_support
+LearnPath Central,Czech Republic,secondary_students,online_programme,monthly,no,"self-paced,quizzes,video_lessons",digital_scale
+MentorGrid,United Kingdom,students_and_parents,mentor_network,subscription,no,"mentor_matching,session_booking,progress_tracking",mentor_marketplace
+AccessEd,Hungary,underserved_students,scholarship_support,free_plus_grants,yes,"advice,grant_matching,community",access_support
+ScholarSprint,Slovakia,applicants,admissions_support,package_fee,no,"essay_support,interview_simulation",application_support
+BrightTrack,Germany,secondary_students,online_programme,annual,yes,"analytics,progress_tracking,parent_reports",digital_scale
+NorthStar Fellows,Hungary,high_potential_students,hybrid_programme,annual,yes,"mentoring,leadership,portfolio_support",premium_hybrid
+UniReady Plus,Croatia,applicants,online_programme,monthly,no,"video_lessons,checklists,essay_guides",application_support
+EduOrbit,Austria,schools,b2b_school_tool,license,no,"student_dashboard,reporting,alerts",institutional_tool
+PathMakers,Hungary,secondary_students,community_programme,low_fee,yes,"events,peer_support,light_mentoring",community_access
+ImpactBridge,Romania,underserved_students,hybrid_programme,grant_funded,yes,"mentoring,financial_aid_help,university_prep",access_support
+CampusPilot,Poland,students_and_parents,advisor_service,package_fee,no,"advising,roadmaps,parent_sessions",advisor_service
+AspireMap,Hungary,secondary_students,online_programme,monthly,yes,"goal_setting,dashboard,mentor_chat",digital_scale
+TalentDock,Czech Republic,schools,b2b_school_tool,license,no,"progress_tracking,benchmarking,reporting",institutional_tool
+OpenPath Scholars,Hungary,underserved_students,community_programme,free_plus_grants,yes,"community,scholarship_info,mentoring",access_support
+ElevateRoute,Slovakia,secondary_students,hybrid_programme,term_fee,no,"mentoring,workshops,parent_updates",premium_hybrid
+UniNavigator,Germany,applicants,advisor_service,package_fee,no,"advising,essay_review,deadlines",advisor_service
